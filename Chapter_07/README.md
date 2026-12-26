@@ -41,10 +41,10 @@ Visit the same URL. The container listens on all internal interfaces and Docker 
 
 ## How the cookbook examples fit together
 
-| Source files | Role in [implementation.py](implementation.py) |
-| --- | --- |
-| `dockerize.py` | The Flask root route calculates fleet requirements. The container flag changes the bind address. |
-| `requirements.txt` | The local install command and image build specify Flask 3. |
-| `Dockerfile` | The inline recipe selects Python, installs Flask, copies the app, exposes port 5000 and starts the service. |
+| Source files         | Role in [implementation.py](implementation.py)                                                               |
+| -------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `dockerize.py`     | The Flask root route calculates fleet requirements. The container flag changes the bind address.            |
+| `requirements.txt` | The local install command and image build specify Flask 3.                                                  |
+| `Dockerfile`       | The inline recipe selects Python, installs Flask, copies the app, exposes port 5000 and starts the service. |
 
 Source material — Packt, [Python Parallel Programming Cookbook, Second Edition · Chapter 7](https://github.com/PacktPublishing/Python-Parallel-Programming-Cookbook-Second-Edition/tree/master/Chapter07). The scenario and test data are original.
